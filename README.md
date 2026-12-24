@@ -81,6 +81,8 @@ The pipeline includes:
 3. Maven-based API test execution.
 4. Test result generation and build status monitoring.
 
+![Allure Report](screenshots/05-Jenkins CICD Pipeline.png)
+
 ## ▶️ How to Execute the Tests
 
 ### Prerequisites
