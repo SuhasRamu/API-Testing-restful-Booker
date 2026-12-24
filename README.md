@@ -122,8 +122,8 @@ To demonstrate practical experience in Java API automation, REST Assured framewo
 
 ## 👩‍💻 Author
 
-**Ashwini B M**
+**SUHAS R**
 
-[GitHub Profile](https://github.com/Ashwini15-BM)
+[GitHub Profile](https://github.com/SuhasRamu)
 
-[Project Repository](https://github.com/Ashwini15-BM/API-Testing-restful-Booker-)
+[Project Repository](https://github.com/SuhasRamu/API-Testing-restful-Booker.git)
