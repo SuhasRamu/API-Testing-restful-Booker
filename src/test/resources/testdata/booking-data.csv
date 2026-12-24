@@ -1,0 +1,5 @@
+firstname,lastname,totalprice,depositpaid,additionalneeds
+suhas,Sharma,1500,true,Breakfast
+Rahul,Kumar,2000,false,Lunch
+John,Smith,2500,true,Dinner
+Priya,Patel,3000,true,WiFi
